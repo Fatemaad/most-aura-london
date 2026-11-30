@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+data/posts_raw.csv
+posts_raw.csv
+most-aura-private/
