@@ -64,17 +64,17 @@ def pull():
         users += d.get("data", [])
     with open(DATA / "profiles.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["handle", "name", "followers", "following", "listed", "account_created", "event_organiser"])
+        w.writerow(["handle", "name", "followers", "following", "listed", "account_created"])
         for u in users:
             m = u["public_metrics"]
             w.writerow([u["username"], u["name"], m["followers_count"], m["following_count"], m["listed_count"],
-                        u["created_at"][:10], old.get(u["username"], {}).get("event_organiser", "no")])
+                        u["created_at"][:10]])
     POSTS_OUT.parent.mkdir(parents=True, exist_ok=True)
     with open(POSTS_OUT, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["handle", "followers", "post_id", "date", "engagement", "label", "text"])
         for u in users:
-            n = 20 if old.get(u["username"], {}).get("event_organiser") == "yes" else AURA_POSTS
+            n = AURA_POSTS  # last 10 original posts, same for everyone
             d = get(f"/users/{u['id']}/tweets", {"max_results": 100, "exclude": "retweets",
                                                   "start_time": START, "end_time": END,
                                                   "tweet.fields": "created_at,public_metrics,in_reply_to_user_id"},

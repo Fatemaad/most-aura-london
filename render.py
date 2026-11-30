@@ -12,7 +12,7 @@ TITLE = ["most aura", "in london tech"]
 FOOTNOTE = (
     "method: aura = percentile of 43.75% log median engagement/post + 31.25% engagement rate (vs followers) "
     "+ 12.5% listed per year + 12.5% log follower/following (no follower-count or account-age term). "
-    "shipping = share of last ≤10 original posts (≤20 for event organisers; 1 Oct–30 Nov 2026) about their own "
+    "shipping = share of last ≤10 original posts (same for everyone; 1 Oct–30 Nov 2026) about their own "
     "launches, demos, product updates, build logs, milestones, or events they host, shrunk toward the group mean "
     "for thin data. centre = group median."
 )
