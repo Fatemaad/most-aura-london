@@ -75,7 +75,7 @@ please don't unfollow me, the formula did this not me. i still want to be invite
 
 ## how to rerun
 
-scoring runs from the committed data, no api keys needed:
+scoring runs from the committed data
 
 ```
 pip install -r requirements.txt   # tested on Pillow 13
