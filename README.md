@@ -71,6 +71,8 @@ the centre of each axis is the group median, so half the people are on each side
 
 open an issue or dm [@fatemallk](https://x.com/fatemallk) with the post and we'll rerun.
 
+please don't unfollow me, the formula did this not me. i still want to be invited to your birthday
+
 ## how to rerun
 
 scoring runs from the committed data, no api keys needed:
