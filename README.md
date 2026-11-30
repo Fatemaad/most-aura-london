@@ -4,7 +4,7 @@
 
 ## what this is
 
-a quadrant chart of 27 people in the early-stage london tech scene. up is aura, down is negative aura. right is shipping, left is yapping. everything on it comes from public x data and the code in this repo, so you can check exactly why you're where you are.
+a quadrant chart of 26 people in the early-stage london tech scene. up is aura, down is negative aura. right is shipping, left is yapping. everything on it comes from public x data and the code in this repo, so you can check exactly why you're where you are.
 
 the four corners:
 
