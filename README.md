@@ -65,7 +65,7 @@ the centre of each axis is the group median, so half the people are on each side
 - post labels are a judgement call, and the per-post labels aren't published here. if you think one of yours was called wrong, see below
 - the window is small (two months, 10 to 20 posts each), so one viral post or one quiet month moves people a lot
 - it's group-relative. adding or removing people shifts everyone's percentile
-- x engagement is a noisy proxy for aura, and plenty of real shipping never gets posted
+- x engagement is a noisy proxy for aura, and plenty of real shipping never gets posted. but if you're shipping in silence... no one knows babe
 
 ## think you're misplaced?
 
