@@ -29,11 +29,15 @@ aura is a percentile within this group, built from four parts:
 | weight | part |
 |---|---|
 | 43.75% | log median engagement per post (last 10 original posts) |
-| 31.25% | engagement rate vs followers (median engagement / followers, log) |
+| 31.25% | engagement rate vs followers (median engagement per post / followers, log) |
 | 12.5% | listed count per year on x |
 | 12.5% | log follower/following ratio |
 
 each part is z-scored within the group, weighted, summed, then turned into a 0 to 100 percentile. raw follower count is not used, and neither is account age on its own, so a big or old account doesn't win just for being big or old.
+
+**engagement per post** = likes + reposts + replies + quotes on one post. we take the median across a person's last 10 original posts, so one viral post doesn't carry them.
+
+**engagement rate** = that median engagement per post divided by the person's follower count. it shows how much of their audience actually reacts, so a 2k account getting 50 per post beats a 20k account getting 50 per post.
 
 ## shipping
 
@@ -47,6 +51,12 @@ everything else is **yapping**: takes, jokes, quotes, news commentary, personal 
 - window: last 10 original posts, or last 20 for event organisers (marked in `data/profiles.csv`), since 1 oct
 - shipping score = shipping posts / posts, shrunk toward the group mean (prior worth 3 posts) so someone with 2 posts can't hit 100%
 - then turned into a percentile within the group
+
+in `data/shipping_counts.csv`:
+
+- **posts considered** = original posts in the window that were labelled (up to 10, or 20 for organisers)
+- **shipping count** = how many of those were shipping
+- **yapping count** = how many of those were yapping. shipping count + yapping count = posts considered
 
 the centre of each axis is the group median, so half the people are on each side.
 
