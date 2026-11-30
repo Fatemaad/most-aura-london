@@ -8,7 +8,7 @@ a quadrant chart of 26 people in the early-stage london tech scene. up is aura, 
 
 the four corners:
 
-- top right: lord of london
+- top right: lords of london tech
 - top left: all yap
 - bottom right: silent killer
 - bottom left: loading…

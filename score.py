@@ -80,7 +80,7 @@ def score(profiles, counts):
         r["aura"] = round(pa[i] * 100)
         r["shipping"] = round(ps_[i] * 100)
         top, right = r["aura"] >= 50, r["shipping"] >= 50
-        r["quadrant"] = {(1, 1): "lord of london", (1, 0): "all yap",
+        r["quadrant"] = {(1, 1): "lords of london tech", (1, 0): "all yap",
                          (0, 1): "silent killer", (0, 0): "loading…"}[(top, right)]
     return sorted(rows, key=lambda r: -r["aura_raw"])
 
